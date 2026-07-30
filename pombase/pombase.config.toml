@@ -1,3 +1,5 @@
+specie = "Schizosaccharomyces pombe"
+source = "PomBase"
 baseurl = "https://www.pombase.org/monthly_release"
 parent = "yyyy/pombase-yyyy-mm-dd"
 child = "genome_sequence_and_features/fasta_format/chromosomes/Schizosaccharomyces_pombe_all_chromosomes.fa"
